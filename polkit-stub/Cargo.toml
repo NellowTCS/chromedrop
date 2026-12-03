@@ -5,7 +5,7 @@ edition = "2021"
 description = "Approves every polkit CheckAuthorization call (ChromeOS has no polkit)"
 
 [dependencies]
-zbus = "5"
+zbus = "6"
 
 [profile.release]
 opt-level = "s"
